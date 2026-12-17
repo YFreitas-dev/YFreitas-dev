@@ -48,7 +48,6 @@ Meu objetivo atual é aprofundar meus conhecimentos técnicos e **ingressar no m
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/YFreitas-dev/YFreitas-dev/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
 
-###
 
 ###
 
